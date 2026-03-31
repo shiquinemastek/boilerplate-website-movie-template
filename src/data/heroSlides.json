@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "tag": "Featured Today",
+    "title": "Frieren",
+    "subtitle": "Beyond Journey's End",
+    "rating": "8.8",
+    "year": "2023",
+    "genre": "Animation",
+    "category": "Action & Adventure",
+    "description": "Decades after her party defeated the Demon King, an old friend's funeral launches the elf wizard Frieren on a journey of self-discovery.",
+    "image": "/img/frieren.jpg"
+  },
+  {
+    "id": 2,
+    "tag": "Popular Now",
+    "title": "Solo Leveling",
+    "subtitle": "Rise of the Hunter",
+    "rating": "8.4",
+    "year": "2024",
+    "genre": "Anime",
+    "category": "Fantasy",
+    "description": "The weakest hunter discovers a strange power that lets him level up alone and become something the world has never seen before.",
+    "image": "/img/solo-leveling.jpg"
+  },
+  {
+    "id": 3,
+    "tag": "Recommended",
+    "title": "Attack on Titan",
+    "subtitle": "Final Chapters",
+    "rating": "9.0",
+    "year": "2023",
+    "genre": "Anime",
+    "category": "Dark Fantasy",
+    "description": "Humanity's final battle reaches its breaking point as friendships, betrayal, and freedom collide in a brutal endgame.",
+    "image": "/img/aot.jpg"
+  }
+]

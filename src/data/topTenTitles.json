@@ -1,0 +1,92 @@
+[
+  {
+    "rank": 1,
+    "title": "Avatar Fire and Ash",
+    "year": "2025",
+    "genre": "Epic Sci-Fi",
+    "image": "",
+    "colorStart": "#742f13",
+    "colorEnd": "#10161f"
+  },
+  {
+    "rank": 2,
+    "title": "Project Hail Mary",
+    "year": "2026",
+    "genre": "Space Drama",
+    "image": "",
+    "colorStart": "#0f6177",
+    "colorEnd": "#0b1326"
+  },
+  {
+    "rank": 3,
+    "title": "Mike and Nick and Alice",
+    "year": "2025",
+    "genre": "Crime Comedy",
+    "image": "",
+    "colorStart": "#e9e1db",
+    "colorEnd": "#8a1e1a"
+  },
+  {
+    "rank": 4,
+    "title": "Frieren",
+    "year": "2023",
+    "genre": "Fantasy Anime",
+    "image": "",
+    "colorStart": "#85d8ef",
+    "colorEnd": "#4c8254"
+  },
+  {
+    "rank": 5,
+    "title": "Jujutsu Kaisen",
+    "year": "2023",
+    "genre": "Dark Fantasy",
+    "image": "",
+    "colorStart": "#791b2f",
+    "colorEnd": "#111827"
+  },
+  {
+    "rank": 6,
+    "title": "Dune Part Two",
+    "year": "2024",
+    "genre": "Sci-Fi",
+    "image": "",
+    "colorStart": "#b78d57",
+    "colorEnd": "#3f2411"
+  },
+  {
+    "rank": 7,
+    "title": "Blue Eye Samurai",
+    "year": "2023",
+    "genre": "Action Drama",
+    "image": "",
+    "colorStart": "#2f5574",
+    "colorEnd": "#111827"
+  },
+  {
+    "rank": 8,
+    "title": "Arcane",
+    "year": "2024",
+    "genre": "Animated Drama",
+    "image": "",
+    "colorStart": "#6b3fd7",
+    "colorEnd": "#1d123f"
+  },
+  {
+    "rank": 9,
+    "title": "One Piece",
+    "year": "2023",
+    "genre": "Adventure",
+    "image": "",
+    "colorStart": "#1789d4",
+    "colorEnd": "#102030"
+  },
+  {
+    "rank": 10,
+    "title": "The Bear",
+    "year": "2024",
+    "genre": "Drama",
+    "image": "",
+    "colorStart": "#c34325",
+    "colorEnd": "#291814"
+  }
+]

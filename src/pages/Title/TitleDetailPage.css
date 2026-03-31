@@ -1,0 +1,339 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+.title-page {
+  min-height: 100vh;
+  background: #050505;
+  color: #ffffff;
+}
+
+.title-page-missing {
+  display: grid;
+  place-items: center;
+  padding: 6rem 1.4rem;
+}
+
+.title-page-missing-box {
+  display: grid;
+  gap: 0.8rem;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+}
+
+.title-page-back-link {
+  color: #ffffff;
+}
+
+.title-page-hero {
+  min-height: 78vh;
+  background-size: cover;
+  background-position: center;
+  padding: 13rem 1.4rem 5rem;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.title-page-back {
+  position: absolute;
+  top: 6.8rem;
+  left: 1.4rem;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.title-page-copy,
+.title-page-actions,
+.title-page-meta,
+.title-page-type,
+.title-page-title,
+.title-page-description,
+.title-player-header,
+.title-episodes-toolbar,
+.title-episode-copy,
+.title-similar-copy,
+.title-section-heading {
+  font-family: "Montserrat", sans-serif;
+}
+
+.title-page-copy {
+  max-width: 760px;
+  display: grid;
+  gap: 1rem;
+}
+
+.title-page-type {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.62);
+  font-size: 0.82rem;
+}
+
+.title-page-title {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 800;
+}
+
+.title-page-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.title-page-description {
+  max-width: 760px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.78);
+  font-size: 1.05rem;
+}
+
+.title-page-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.6rem;
+}
+
+.title-page-primary,
+.title-page-secondary,
+.title-season-select {
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 999px;
+  padding: 0.95rem 1.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.title-page-primary {
+  background: #ffffff;
+  color: #101010;
+  font-weight: 700;
+}
+
+.title-page-secondary,
+.title-season-select {
+  background: rgba(255,255,255,0.08);
+  color: #ffffff;
+}
+
+.title-player-section,
+.title-episodes-section,
+.title-similar-section {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 2.5rem 1.4rem 0;
+}
+
+.title-player-wrap {
+  display: grid;
+  gap: 1rem;
+}
+
+.title-player-header h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.title-player-header p {
+  margin-top: 0.35rem;
+  color: rgba(255,255,255,0.62);
+}
+
+.title-player-frame {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 1.4rem;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: #000;
+  box-shadow: 0 22px 60px rgba(0,0,0,0.34);
+}
+
+.title-player-frame iframe {
+  width: 100%;
+  height: min(56.25vw, 600px);
+  min-height: 260px;
+  border: 0;
+  display: block;
+}
+
+.title-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.4rem;
+}
+
+.title-section-accent {
+  width: 4px;
+  height: 2rem;
+  border-radius: 999px;
+  background: #e52b2b;
+}
+
+.title-section-heading h2 {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.title-episodes-toolbar {
+  margin-bottom: 1rem;
+}
+
+.title-season-select {
+  min-width: 180px;
+  appearance: none;
+}
+
+.title-episodes-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.title-episode-card {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 1rem;
+  text-align: left;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 1.25rem;
+  background: rgba(255,255,255,0.03);
+  color: #ffffff;
+  padding: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.title-episode-card:hover,
+.title-episode-card.active {
+  transform: translateY(-3px);
+  border-color: rgba(229,43,43,0.45);
+  background: rgba(229,43,43,0.08);
+}
+
+.title-episode-thumb {
+  min-height: 72px;
+  border-radius: 1rem;
+  background: linear-gradient(145deg, rgba(229,43,43,0.45), rgba(255,255,255,0.06));
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 0.6rem;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.title-episode-copy {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.title-episode-copy h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.title-episode-duration {
+  color: rgba(255,255,255,0.58);
+}
+
+.title-episode-copy p:last-child {
+  color: rgba(255,255,255,0.76);
+  line-height: 1.6;
+}
+
+.title-similar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  padding-bottom: 4rem;
+}
+
+.title-similar-card {
+  text-decoration: none;
+  color: inherit;
+}
+
+.title-similar-poster {
+  min-height: 15rem;
+  border-radius: 1.2rem;
+  background-size: cover;
+  background-position: center;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.title-similar-badge {
+  align-self: flex-start;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.7rem;
+  background: rgba(8,8,8,0.72);
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.title-similar-copy h3,
+.title-similar-copy p {
+  font-family: "Montserrat", sans-serif;
+}
+
+.title-similar-copy h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.title-similar-copy p {
+  margin-top: 0.35rem;
+  color: rgba(255,255,255,0.7);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 1100px) {
+  .title-similar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .title-player-frame iframe {
+    height: min(56.25vw, 520px);
+  }
+}
+
+@media (max-width: 768px) {
+  .title-page-hero {
+    padding-top: 7rem;
+    min-height: auto;
+  }
+
+  .title-player-frame iframe {
+    height: min(56.25vw, 320px);
+    min-height: 220px;
+  }
+
+  .title-episode-card {
+    grid-template-columns: 1fr;
+  }
+
+  .title-similar-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.title-page-status {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.title-page-status-error {
+  color: #ff8d8d;
+}
