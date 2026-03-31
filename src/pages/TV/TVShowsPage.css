@@ -1,0 +1,218 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
+.tv-page {
+  min-height: 100vh;
+  background: #050505;
+  color: #ffffff;
+}
+
+.tv-page-hero {
+  padding: 8rem 1.4rem 2.5rem;
+  background:
+    radial-gradient(circle at top left, rgba(229, 43, 43, 0.18), transparent 30%),
+    linear-gradient(180deg, #0a0a0a, #050505);
+}
+
+.tv-page-copy {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  gap: 0.8rem;
+  margin-left: 130px;
+}
+
+.tv-page-kicker,
+.tv-page-title,
+.tv-page-description,
+.tv-page-tab,
+.tv-page-chip,
+.tv-page-badge,
+.tv-page-rating,
+.tv-page-card-bottom,
+.tv-page-fallback-copy {
+  font-family: "Montserrat", sans-serif;
+}
+
+.tv-page-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.54);
+}
+
+.tv-page-title {
+  font-size: clamp(2.4rem, 5vw, 4.4rem);
+  font-weight: 800;
+}
+
+.tv-page-description {
+  max-width: 680px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.tv-page-content {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 1.4rem 4rem;
+}
+
+.tv-page-toolbar {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.tv-page-sort-tabs,
+.tv-page-genre-row {
+  display: flex;
+  gap: 0.9rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tv-page-sort-tabs::-webkit-scrollbar,
+.tv-page-genre-row::-webkit-scrollbar {
+  display: none;
+}
+
+.tv-page-tab,
+.tv-page-chip {
+  border: 0;
+  white-space: nowrap;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.62);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.tv-page-tab:hover,
+.tv-page-chip:hover {
+  transform: translateY(-2px);
+}
+
+.tv-page-tab {
+  padding: 0.8rem 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-bottom: 2px solid transparent;
+}
+
+.tv-page-tab.active {
+  color: #ffffff;
+  border-bottom-color: #e52b2b;
+}
+
+.tv-page-chip {
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.tv-page-chip.active {
+  background: rgba(229, 43, 43, 0.16);
+  color: #ffffff;
+}
+
+.tv-page-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.tv-page-card {
+  min-width: 0;
+  will-change: transform, opacity;
+}
+
+.tv-page-poster {
+  min-height: 16rem;
+  border-radius: 1.2rem;
+  background-size: cover;
+  background-position: center;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.3);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.tv-page-poster:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 52px rgba(0, 0, 0, 0.38);
+}
+
+.tv-page-card-top,
+.tv-page-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.tv-page-badge,
+.tv-page-rating {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.75rem;
+  border-radius: 0.75rem;
+  background: rgba(8, 8, 8, 0.68);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.tv-page-fallback-copy {
+  max-width: 13rem;
+}
+
+.tv-page-fallback-copy h2 {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 800;
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.tv-page-card-bottom {
+  align-items: flex-end;
+}
+
+.tv-page-card-bottom h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.tv-page-card-bottom p {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.76);
+  text-align: right;
+}
+
+@media (max-width: 1100px) {
+  .tv-page-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .tv-page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tv-page-card-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tv-page-card-bottom p {
+    text-align: left;
+  }
+}
+
+.tv-page-card-link {
+  text-decoration: none;
+  color: inherit;
+}

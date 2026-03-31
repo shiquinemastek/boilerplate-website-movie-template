@@ -1,0 +1,438 @@
+﻿[
+  {
+    "id": 1,
+    "slug": "project-hail-mary",
+    "title": "Project Hail Mary",
+    "type": "movie",
+    "category": "movie",
+    "imdbId": "tt12042730",
+    "tmdbId": "950396",
+    "year": 2026,
+    "rating": 8.2,
+    "featured": true,
+    "featuredRank": 1,
+    "genres": ["Sci-Fi", "Drama"],
+    "description": "A lone astronaut wakes up on a desperate interstellar mission and must use science, memory, and instinct to save humanity.",
+    "duration": "2h 12m",
+    "image": "",
+    "colorStart": "#0a5870",
+    "colorEnd": "#09131f"
+  },
+  {
+    "id": 2,
+    "slug": "avatar-fire-and-ash",
+    "title": "Avatar Fire and Ash",
+    "type": "movie",
+    "category": "movie",
+    "imdbId": "tt1757678",
+    "tmdbId": "83533",
+    "year": 2025,
+    "rating": 7.3,
+    "featured": true,
+    "featuredRank": 2,
+    "genres": ["Fantasy", "Adventure"],
+    "description": "Jake Sully and Neytiri face a dangerous new clan on Pandora as old grief and new conflict pull their family into war again.",
+    "duration": "3h 18m",
+    "image": "",
+    "colorStart": "#a54b1e",
+    "colorEnd": "#120f1d"
+  },
+  {
+    "id": 3,
+    "slug": "send-help",
+    "title": "Send Help",
+    "type": "movie",
+    "category": "movie",
+    "imdbId": "tt27936113",
+    "tmdbId": "1122338",
+    "year": 2025,
+    "rating": 7.1,
+    "featured": true,
+    "featuredRank": 3,
+    "genres": ["Horror", "Thriller"],
+    "description": "A survival story twists into something darker when a desperate distress signal awakens secrets no one was ready to face.",
+    "duration": "1h 47m",
+    "image": "",
+    "colorStart": "#5d0f18",
+    "colorEnd": "#0b1117"
+  },
+  {
+    "id": 4,
+    "slug": "goat",
+    "title": "Goat",
+    "type": "movie",
+    "category": "movie",
+    "imdbId": "tt18773828",
+    "tmdbId": "1188417",
+    "year": 2026,
+    "rating": 6.9,
+    "featured": true,
+    "featuredRank": 4,
+    "genres": ["Family", "Comedy"],
+    "description": "A chaotic underdog comedy about chasing greatness, unlikely teamwork, and finding confidence in the loudest room imaginable.",
+    "duration": "1h 56m",
+    "image": "",
+    "colorStart": "#54816f",
+    "colorEnd": "#2c160e"
+  },
+  {
+    "id": 5,
+    "slug": "frieren",
+    "title": "Frieren",
+    "type": "series",
+    "category": "anime",
+    "imdbId": "tt22248376",
+    "tmdbId": "209867",
+    "year": 2023,
+    "rating": 9.0,
+    "featured": true,
+    "featuredRank": 5,
+    "genres": ["Fantasy", "Adventure"],
+    "description": "After the great journey ends, Frieren begins a more personal one, learning what time, grief, and friendship really mean.",
+    "image": "",
+    "colorStart": "#7fe2ee",
+    "colorEnd": "#4a8d4f",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "The Journey's End",
+            "duration": "24 min",
+            "overview": "The legendary party reunites years after victory, but Frieren discovers how differently time passes for humans and elves.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "A New Beginning",
+            "duration": "24 min",
+            "overview": "With a new apprentice and an old regret, Frieren sets out to retrace forgotten moments from the past.",
+            "image": ""
+          },
+          {
+            "episode": 3,
+            "title": "Town of Phantoms",
+            "duration": "24 min",
+            "overview": "The road ahead reveals strange magic, quiet danger, and another lesson about what remains after heroes are gone.",
+            "image": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "arcane",
+    "title": "Arcane",
+    "type": "series",
+    "category": "anime",
+    "imdbId": "tt11126994",
+    "tmdbId": "94605",
+    "year": 2024,
+    "rating": 8.9,
+    "featured": false,
+    "featuredRank": 6,
+    "genres": ["Fantasy", "Drama"],
+    "description": "In the split cities of Piltover and Zaun, invention, ambition, and family tragedy ignite a conflict that changes everything.",
+    "image": "",
+    "colorStart": "#6b3fd7",
+    "colorEnd": "#1d123f",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "Welcome to the Playground",
+            "duration": "41 min",
+            "overview": "Old wounds and new inventions collide as two sisters are pulled toward opposite futures.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "Some Mysteries Are Better Left Unsolved",
+            "duration": "39 min",
+            "overview": "A dangerous breakthrough in Piltover sends shockwaves below the city.",
+            "image": ""
+          },
+          {
+            "episode": 3,
+            "title": "The Base Violence Necessary for Change",
+            "duration": "43 min",
+            "overview": "A reckless rescue and rising unrest set the stage for tragedy in Zaun.",
+            "image": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "blue-eye-samurai",
+    "title": "Blue Eye Samurai",
+    "type": "series",
+    "category": "anime",
+    "imdbId": "tt13309742",
+    "tmdbId": "205159",
+    "year": 2023,
+    "rating": 8.7,
+    "featured": false,
+    "featuredRank": 7,
+    "genres": ["Action", "Drama"],
+    "description": "A master swordswoman driven by revenge cuts through Edo-era Japan while hiding the truth about who she is.",
+    "image": "",
+    "colorStart": "#2f5574",
+    "colorEnd": "#111827",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "Hammerscale",
+            "duration": "46 min",
+            "overview": "Mizu's hunt begins with bloodshed, betrayal, and the first crack in a carefully built disguise.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "An Unexpected Ally",
+            "duration": "44 min",
+            "overview": "A reluctant partnership offers Mizu a faster path forward, at a cost.",
+            "image": ""
+          },
+          {
+            "episode": 3,
+            "title": "The Four White Men",
+            "duration": "47 min",
+            "overview": "The search narrows, but every answer draws sharper enemies into the fight.",
+            "image": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "dune-part-two",
+    "title": "Dune Part Two",
+    "type": "movie",
+    "category": "movie",
+    "imdbId": "tt15239678",
+    "tmdbId": "693134",
+    "year": 2024,
+    "rating": 8.8,
+    "featured": false,
+    "featuredRank": 8,
+    "genres": ["Sci-Fi", "Adventure"],
+    "description": "Paul Atreides embraces his destiny among the Fremen as prophecy, war, and vengeance reshape Arrakis.",
+    "duration": "2h 46m",
+    "image": "",
+    "colorStart": "#af8e57",
+    "colorEnd": "#342012"
+  },
+  {
+    "id": 9,
+    "slug": "the-bear",
+    "title": "The Bear",
+    "type": "series",
+    "category": "series",
+    "imdbId": "tt14452776",
+    "tmdbId": "136315",
+    "year": 2024,
+    "rating": 8.6,
+    "featured": false,
+    "featuredRank": 9,
+    "genres": ["Drama", "Comedy"],
+    "description": "A gifted chef returns home to save a failing sandwich shop, where grief, pressure, and brilliance boil over every day.",
+    "image": "",
+    "colorStart": "#bd4d29",
+    "colorEnd": "#2d1813",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "System",
+            "duration": "28 min",
+            "overview": "Carmy enters a kitchen drowning in debt, chaos, and grief, determined to change it anyway.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "Hands",
+            "duration": "31 min",
+            "overview": "An overloaded lunch service turns into a test of leadership and survival.",
+            "image": ""
+          },
+          {
+            "episode": 3,
+            "title": "Brigade",
+            "duration": "27 min",
+            "overview": "The team starts finding rhythm as Carmy tries to build trust one station at a time.",
+            "image": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "jujutsu-kaisen",
+    "title": "Jujutsu Kaisen",
+    "type": "series",
+    "category": "anime",
+    "imdbId": "tt12343534",
+    "tmdbId": "95479",
+    "year": 2023,
+    "rating": 8.5,
+    "featured": false,
+    "featuredRank": 10,
+    "genres": ["Fantasy", "Action"],
+    "description": "Yuji Itadori enters a deadly world of curses, sorcerers, and impossible choices after swallowing a cursed relic.",
+    "image": "",
+    "colorStart": "#791b2f",
+    "colorEnd": "#111827",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "Ryomen Sukuna",
+            "duration": "24 min",
+            "overview": "Yuji's ordinary life ends the night he protects his friends from a cursed object with a terrible history.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "For Myself",
+            "duration": "24 min",
+            "overview": "Awakening to a new reality, Yuji faces the cost of survival and a future he never chose.",
+            "image": ""
+          },
+          {
+            "episode": 3,
+            "title": "Girl of Steel",
+            "duration": "24 min",
+            "overview": "A mission with unexpected allies tests whether Yuji can fight as more than raw power.",
+            "image": ""
+          }
+        ]
+      },
+      {
+        "season": 2,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "Hidden Inventory",
+            "duration": "24 min",
+            "overview": "A look into Gojo and Geto's past reveals the mission that changed everything.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "Premature Death",
+            "duration": "24 min",
+            "overview": "The weight of failure and ideology begins to fracture old friendships.",
+            "image": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "one-piece",
+    "title": "One Piece",
+    "type": "series",
+    "category": "anime",
+    "imdbId": "tt0388629",
+    "tmdbId": "37854",
+    "year": 2023,
+    "rating": 8.4,
+    "featured": false,
+    "featuredRank": 11,
+    "genres": ["Adventure", "Fantasy"],
+    "description": "Monkey D. Luffy gathers an unforgettable crew and chases the greatest treasure in the world across a sea of danger.",
+    "image": "",
+    "colorStart": "#1789d4",
+    "colorEnd": "#102030",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "I'm Luffy! The Man Who Will Become King of the Pirates!",
+            "duration": "24 min",
+            "overview": "A boy with a straw hat starts the journey that will shake the seas.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "Enter the Great Swordsman! Pirate Hunter Roronoa Zoro!",
+            "duration": "24 min",
+            "overview": "Luffy makes his first major recruit and gains a deadly ally.",
+            "image": ""
+          },
+          {
+            "episode": 3,
+            "title": "Morgan versus Luffy! Who's This Beautiful Young Girl?",
+            "duration": "24 min",
+            "overview": "The crew's first steps together begin with a corrupt Marine base.",
+            "image": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "silo",
+    "title": "Silo",
+    "type": "series",
+    "category": "series",
+    "imdbId": "tt14688458",
+    "tmdbId": "125988",
+    "year": 2025,
+    "rating": 8.3,
+    "featured": false,
+    "featuredRank": 12,
+    "genres": ["Sci-Fi", "Thriller"],
+    "description": "In an underground world built on rules and fear, one engineer begins pulling at the threads of a dangerous truth.",
+    "image": "",
+    "colorStart": "#657077",
+    "colorEnd": "#1a1d22",
+    "seasons": [
+      {
+        "season": 1,
+        "episodes": [
+          {
+            "episode": 1,
+            "title": "Freedom Day",
+            "duration": "58 min",
+            "overview": "A ritual cleaning and a buried mystery force the silo to confront its most dangerous question.",
+            "image": ""
+          },
+          {
+            "episode": 2,
+            "title": "Holston's Pick",
+            "duration": "52 min",
+            "overview": "Juliette is drawn into a deeper conspiracy after an unthinkable request leaves the silo shaken.",
+            "image": ""
+          },
+          {
+            "episode": 3,
+            "title": "Machines",
+            "duration": "49 min",
+            "overview": "A routine repair becomes a fight for survival and a turning point for Juliette's future.",
+            "image": ""
+          }
+        ]
+      }
+    ]
+  }
+]
